@@ -1,0 +1,24 @@
+{
+  "id": "storm-drain-13",
+  "gateways": {
+    "g1": {
+      "retention_bytes": 300,
+      "sensors": [
+        "d1"
+      ],
+      "links": [
+        "g1-main",
+        "g1-back"
+      ]
+    }
+  },
+  "priority": {
+    "alarm": 2,
+    "archive": 1
+  },
+  "archive_window_count": 3,
+  "link_preference": [
+    "main",
+    "back"
+  ]
+}

@@ -1,0 +1,8 @@
+{"cursor": 1, "at": 0, "source": "network", "kind": "link", "fields": {"gateway": "g1", "link": "g1-main", "state": "up", "bytes": 250, "through_s": 10}}
+{"cursor": 2, "at": 1, "source": "g1", "kind": "frame", "fields": {"gateway": "g1", "sensor": "d1", "boot": "c1", "seq": 1, "sample_s": 1, "size": 100, "priority": "archive", "payload": {"depth_mm": 12}}}
+{"cursor": 3, "at": 2, "source": "g1", "kind": "frame", "fields": {"gateway": "g1", "sensor": "d1", "boot": "c1", "seq": 2, "sample_s": 2, "size": 120, "priority": "alarm", "payload": {"incident": "pool-1", "phase": "trigger", "ordinal": 1, "depth_mm": 140}}}
+{"cursor": 4, "at": 6, "source": "network", "kind": "link", "fields": {"gateway": "g1", "link": "g1-main", "state": "down", "bytes": 0, "through_s": 0}}
+{"cursor": 5, "at": 7, "source": "g1", "kind": "frame", "fields": {"gateway": "g1", "sensor": "d1", "boot": "c1", "seq": 3, "sample_s": 7, "size": 120, "priority": "alarm", "payload": {"incident": "pool-1", "phase": "clear", "ordinal": 2, "depth_mm": 20}}}
+{"cursor": 6, "at": 9, "source": "network", "kind": "link", "fields": {"gateway": "g1", "link": "g1-back", "state": "up", "bytes": 130, "through_s": 14}}
+{"cursor": 7, "at": 12, "source": "desk", "kind": "durable", "fields": {"ref": "b9", "frames": [["d1", "c1", 2]]}}
+{"cursor": 8, "at": 15, "source": "network", "kind": "link", "fields": {"gateway": "g1", "link": "g1-main", "state": "up", "bytes": 250, "through_s": 20}}
