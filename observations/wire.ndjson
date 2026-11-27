@@ -1,0 +1,22 @@
+{"cursor": 1, "at": 0, "source": "network", "kind": "link", "fields": {"gateway": "g1", "link": "g1-main", "state": "down", "bytes": 0, "through_s": 0}}
+{"cursor": 2, "at": 0, "source": "network", "kind": "link", "fields": {"gateway": "g2", "link": "g2-main", "state": "down", "bytes": 0, "through_s": 0}}
+{"cursor": 3, "at": 5, "source": "g1", "kind": "frame", "fields": {"gateway": "g1", "sensor": "d1", "boot": "b1", "seq": 7, "sample_s": 5, "size": 110, "priority": "archive", "payload": {"depth_mm": 18}}}
+{"cursor": 4, "at": 8, "source": "g1", "kind": "frame", "fields": {"gateway": "g1", "sensor": "d2", "boot": "x8", "seq": 14, "sample_s": 8, "size": 120, "priority": "alarm", "payload": {"incident": "sink-2", "phase": "trigger", "ordinal": 1, "depth_mm": 170}}}
+{"cursor": 5, "at": 8, "source": "g2", "kind": "frame", "fields": {"gateway": "g2", "sensor": "d2", "boot": "x8", "seq": 14, "sample_s": 8, "size": 120, "priority": "alarm", "payload": {"incident": "sink-2", "phase": "trigger", "ordinal": 1, "depth_mm": 170}}}
+{"cursor": 6, "at": 12, "source": "g2", "kind": "frame", "fields": {"gateway": "g2", "sensor": "d3", "boot": "a4", "seq": 1, "sample_s": 12, "size": 110, "priority": "archive", "payload": {"depth_mm": 28}}}
+{"cursor": 7, "at": 15, "source": "network", "kind": "link", "fields": {"gateway": "g1", "link": "g1-main", "state": "up", "bytes": 230, "through_s": 19}}
+{"cursor": 8, "at": 20, "source": "g1", "kind": "attempt", "fields": {"gateway": "g1", "link": "g1-main", "ref": "a15", "state": "timeout"}}
+{"cursor": 9, "at": 21, "source": "g1", "kind": "frame", "fields": {"gateway": "g1", "sensor": "d2", "boot": "x8", "seq": 15, "sample_s": 20, "size": 120, "priority": "alarm", "payload": {"incident": "sink-2", "phase": "update", "ordinal": 2, "depth_mm": 186}}}
+{"cursor": 10, "at": 26, "source": "g2", "kind": "frame", "fields": {"gateway": "g2", "sensor": "d2", "boot": "x8", "seq": 16, "sample_s": 25, "size": 120, "priority": "alarm", "payload": {"incident": "sink-2", "phase": "clear", "ordinal": 3, "depth_mm": 35}}}
+{"cursor": 11, "at": 26, "source": "network", "kind": "link", "fields": {"gateway": "g2", "link": "g2-back", "state": "up", "bytes": 130, "through_s": 28}}
+{"cursor": 12, "at": 28, "source": "desk", "kind": "durable", "fields": {"ref": "a26", "frames": [["d2", "x8", 16]]}}
+{"cursor": 13, "at": 29, "source": "desk", "kind": "handled", "fields": {"incident": "sink-2", "ordinal": 3, "desk": "desk-night"}}
+{"cursor": 14, "at": 31, "source": "network", "kind": "link", "fields": {"gateway": "g1", "link": "g1-back", "state": "up", "bytes": 120, "through_s": 34}}
+{"cursor": 15, "at": 32, "source": "g1", "kind": "overwrite", "fields": {"gateway": "g1", "frames": [["d1", "b1", 7]]}}
+{"cursor": 16, "at": 34, "source": "desk", "kind": "durable", "fields": {"ref": "a15", "frames": [["d2", "x8", 14]]}}
+{"cursor": 17, "at": 35, "source": "g1", "kind": "frame", "fields": {"gateway": "g1", "sensor": "d1", "boot": "b1", "seq": 8, "sample_s": 35, "size": 110, "priority": "archive", "payload": {"depth_mm": 31}}}
+{"cursor": 18, "at": 38, "source": "network", "kind": "link", "fields": {"gateway": "g2", "link": "g2-main", "state": "up", "bytes": 350, "through_s": 46}}
+{"cursor": 19, "at": 39, "source": "g2", "kind": "frame", "fields": {"gateway": "g2", "sensor": "d1", "boot": "b1", "seq": 7, "sample_s": 5, "size": 110, "priority": "archive", "payload": {"depth_mm": 18}}}
+{"cursor": 20, "at": 43, "source": "desk", "kind": "durable", "fields": {"ref": "a38", "frames": [["d1", "b1", 7], ["d3", "a4", 1]]}}
+{"cursor": 21, "at": 45, "source": "g1", "kind": "frame", "fields": {"gateway": "g1", "sensor": "d2", "boot": "x9", "seq": 14, "sample_s": 44, "size": 120, "priority": "alarm", "payload": {"incident": "sink-7", "phase": "trigger", "ordinal": 1, "depth_mm": 164}}}
+{"cursor": 22, "at": 49, "source": "network", "kind": "link", "fields": {"gateway": "g1", "link": "g1-main", "state": "up", "bytes": 380, "through_s": 56}}
